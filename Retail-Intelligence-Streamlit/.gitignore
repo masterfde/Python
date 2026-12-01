@@ -1,0 +1,35 @@
+# Python environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Automated testing
+.pytest_cache/
+.coverage
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Dataset protection
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Generated reports
+reports/
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
