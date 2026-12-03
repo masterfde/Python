@@ -1,9 +1,0 @@
-order_id,region,units,revenue,delivery_days
-1,North,3,450,2
-2,South,5,750,4
-3,North,2,300,3
-4,West,8,1200,5
-5,East,4,600,
-6,South,,900,3
-7,West,7,1050,4
-8,,2,300,2
